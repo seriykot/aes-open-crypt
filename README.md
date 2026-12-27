@@ -14,9 +14,9 @@ format 3 by default or format 2 for older AES Crypt versions. No telemetry or
 network access.
 
 <p align="center">
-  <a href="https://github.com/seriykot/aes-open-crypt/releases/tag/v0.3.0"><img src="https://img.shields.io/badge/release-v0.3.0-286b57" alt="Release 0.3.0"></a>
-  <img src="https://img.shields.io/badge/macOS-13%2B-286b57?logo=apple&logoColor=white" alt="macOS 13 or later">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-286b57" alt="MIT License"></a>
+  <a href="https://github.com/seriykot/aes-open-crypt/releases/tag/v0.3.0"><img src="docs/assets/badge-release.svg" alt="Release 0.3.0"></a>
+  <img src="docs/assets/badge-macos.svg" alt="macOS 13 or later">
+  <a href="LICENSE"><img src="docs/assets/badge-license.svg" alt="MIT License"></a>
 </p>
 
 ## 📦 Download
